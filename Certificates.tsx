@@ -1,5 +1,5 @@
 import { Award, ExternalLink, Calendar } from 'lucide-react';
-import { certificatesData } from '../data';
+import { certificatesData } from './data';
 
 export default function Certificates() {
   return (

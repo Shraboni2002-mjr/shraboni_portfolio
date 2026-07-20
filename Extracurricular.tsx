@@ -1,5 +1,5 @@
 import { HeartHandshake, Users, Award, Calendar, Layers, Globe, Music } from 'lucide-react';
-import { extracurricularsData } from '../data';
+import { extracurricularsData } from './data';
 
 const getActivityIcon = (icon?: string, title?: string, role?: string) => {
   if (icon) {

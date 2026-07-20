@@ -1,5 +1,5 @@
 import { Trophy, Award, Landmark, BookOpen, Globe2 } from 'lucide-react';
-import { achievementsData } from '../data';
+import { achievementsData } from './data';
 
 const getAchievementIcon = (type: string) => {
   switch (type) {

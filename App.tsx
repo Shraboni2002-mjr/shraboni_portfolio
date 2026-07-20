@@ -4,18 +4,18 @@
  */
 
 import { useState, useEffect } from 'react';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import About from './components/About';
-import Education from './components/Education';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import Achievements from './components/Achievements';
-import Certificates from './components/Certificates';
-import Extracurricular from './components/Extracurricular';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import InteractiveResume from './components/InteractiveResume';
+import Header from './Header';
+import Hero from './Hero';
+import About from './About';
+import Education from './Education';
+import Skills from './Skills';
+import Projects from './Projects';
+import Achievements from './Achievements';
+import Certificates from './Certificates';
+import Extracurricular from './Extracurricular';
+import Contact from './Contact';
+import Footer from './Footer';
+import InteractiveResume from './InteractiveResume';
 import { AnimatePresence } from 'motion/react';
 
 export default function App() {

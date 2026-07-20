@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { BookOpen, GraduationCap, Calendar, Award } from 'lucide-react';
-import { educationData } from '../data';
+import { educationData } from './data';
 
 const coursesDetails = [
   { code: 'CSE 110', name: 'Object-Oriented Programming', focus: 'Encapsulation, Polymorphism, Inheritance, Exception Handling, OOP Design Patterns (Java)' },

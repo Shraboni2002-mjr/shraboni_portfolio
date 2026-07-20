@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { ArrowDown, GraduationCap, Sparkles } from 'lucide-react';
-import { personalInfo } from '../data';
+import { personalInfo } from './data';
 
 interface HeroProps {
   onOpenResume: () => void;

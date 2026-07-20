@@ -1,5 +1,5 @@
 import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
-import { socialLinks, personalInfo } from '../data';
+import { socialLinks, personalInfo } from './data';
 
 export default function Footer() {
   const scrollToTop = () => {

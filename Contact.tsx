@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Mail, Github, Linkedin, FileText, Check, Copy } from 'lucide-react';
-import { socialLinks } from '../data';
+import { socialLinks } from './data';
 
 interface ContactProps {
   onOpenResume: () => void;
