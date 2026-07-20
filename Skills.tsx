@@ -1,5 +1,5 @@
 import { Terminal, Globe, Brain, Cpu, Database } from 'lucide-react';
-import { skillsData } from '../data';
+import { skillsData } from './data';
 
 const getCategoryIcon = (id: string) => {
   switch (id) {

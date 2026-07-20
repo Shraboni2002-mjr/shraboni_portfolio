@@ -1,6 +1,6 @@
 import { X, Printer, Download, ExternalLink } from 'lucide-react';
 import { motion } from 'motion/react';
-import { personalInfo, educationData, skillsData, projectsData, achievementsData, certificatesData, extracurricularsData, socialLinks } from '../data';
+import { personalInfo, educationData, skillsData, projectsData, achievementsData, certificatesData, extracurricularsData, socialLinks } from './data';
 
 interface InteractiveResumeProps {
   isOpen: boolean;

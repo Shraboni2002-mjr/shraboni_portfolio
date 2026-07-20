@@ -1,5 +1,5 @@
 import { FolderGit2, Github, ExternalLink, ArrowUpRight } from 'lucide-react';
-import { projectsData } from '../data';
+import { projectsData } from './data';
 
 export default function Projects() {
   return (
