@@ -1,20 +1,129 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌐 Personal Portfolio
 
-# Run and deploy your AI Studio app
+A modern, responsive portfolio website showcasing my academic journey, technical skills, projects, certifications, and extracurricular activities as a Computer Science & Engineering undergraduate with a growing interest in Artificial Intelligence and Machine Learning.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/a3e8d086-84fb-4528-a7ff-2fcc59ff24a1
+🔗 **Portfolio:** *https://majumder-portfolio.netlify.app/*
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 👩‍💻 About Me
+
+I'm **Shraboni Majumder Borsha**, a Computer Science & Engineering undergraduate passionate about building practical software solutions and exploring the fields of Artificial Intelligence and Machine Learning.
+
+This portfolio highlights my academic background, featured projects, certifications, and activities beyond the classroom.
+
+---
+
+## ✨ Features
+
+* Responsive design for desktop, tablet, and mobile
+* Clean and modern user interface
+* Academic profile and educational background
+* Featured software and AI projects
+* Technical skills overview
+* Certifications
+* Extracurricular activities
+* Contact information
+* Smooth animations and transitions
+
+---
+
+## 🛠️ Built With
+
+* React
+* Vite
+* TypeScript
+* Tailwind CSS
+* Motion
+* Lucide React
+
+---
+
+## 📂 Project Structure
+
+```text
+├── public/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   ├── assets/
+│   └── styles/
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Shraboni2002-mjr/my_portfolio.git
+```
+
+### Navigate to the project
+
+```bash
+cd my_portfolio
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 📌 Featured Projects
+
+* 🤖 AI Note Summarizer & Quiz Generator
+* 🎓 Student Management System
+* 💼 Talent Hub (Team Project)
+
+---
+
+## 📜 Certifications
+
+* Kaggle — Intro to Machine Learning
+* Kaggle — Pandas
+
+---
+
+## 🌱 Currently Learning
+
+* Artificial Intelligence
+* Machine Learning
+* Deep Learning
+* Computer Vision
+* Large Language Models (LLMs)
+
+---
+
+## 🤝 Connect With Me
+
+* **GitHub:** https://github.com/Shraboni2002-mjr
+* **LinkedIn:** *https://www.linkedin.com/in/shraboni-mjr/*
+* **Email:** *shrabonimjr02@gmail.com*
+
+---
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+⭐ If you enjoyed exploring this portfolio, feel free to star the repository!
