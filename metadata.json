@@ -1,0 +1,6 @@
+{
+  "name": "Academic Portfolio",
+  "description": "Academic portfolio for Shraboni Majumder Borsha, a Computer Science & Engineering undergraduate student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
